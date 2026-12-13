@@ -1,7 +1,8 @@
 name: Dehumidifier
 products:
   - id: biflejkeshx1sqig
-    model: D825A
+    manufacturer: Qlima
+    model: D825PA
 entities:
   - entity: humidifier
     class: dehumidifier
